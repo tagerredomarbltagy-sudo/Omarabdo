@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameVault | منصة بيع حسابات الألعاب</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content container">
+        <h1>GameVault</h1>
+        <p>منصة متكاملة وآمنة لبيع حسابات الألعاب: ببجي، فيفا، بيس وغيرها.</p>
+        <a href="#store" class="cta">ابدأ الشراء الآن</a>
+      </div>
+    </header>
+
+    <section class="stats container" id="stats"></section>
+
+    <section class="container" id="store">
+      <div class="filters">
+        <input id="gameFilter" type="text" placeholder="ابحث باسم اللعبة..." />
+        <input id="maxPriceFilter" type="number" placeholder="أقصى سعر" />
+        <button id="applyFilters">تصفية</button>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="container order-section">
+      <h2>إتمام الطلب بأمان</h2>
+      <form id="orderForm" class="order-form">
+        <select id="productId" required></select>
+        <input id="customerName" type="text" placeholder="الاسم الكامل" required />
+        <input id="customerEmail" type="email" placeholder="البريد الإلكتروني" required />
+        <select id="paymentMethod" required>
+          <option value="">اختر طريقة الدفع</option>
+          <option value="credit_card">بطاقة بنكية</option>
+          <option value="wallet">محفظة رقمية</option>
+          <option value="bank_transfer">تحويل بنكي</option>
+        </select>
+        <button type="submit">تأكيد الطلب</button>
+      </form>
+      <p id="orderResult"></p>
+    </section>
+
+    <footer>
+      <p>© GameVault - تجربة شراء موثوقة، تسليم فوري، ودعم متواصل.</p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

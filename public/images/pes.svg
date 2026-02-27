@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4568dc"/>
+      <stop offset="100%" stop-color="#b06ab3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#g3)"/>
+  <text x="50%" y="48%" text-anchor="middle" fill="#fff" font-size="52" font-family="Tahoma">eFootball PES</text>
+  <text x="50%" y="62%" text-anchor="middle" fill="#f0e9ff" font-size="24" font-family="Tahoma">Legendary Squad</text>
+</svg>
