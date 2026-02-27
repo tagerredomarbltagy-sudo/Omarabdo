@@ -1,5 +1,3 @@
 {
-  "token": "8375863724:AAG7unpG75bD4UCHeBfri7iW5fPfu_d6JOg",
-  "id": "6361463109",
-  "host": "https://saqrking4.onrender.com"
+  "note": "Legacy malicious bot configuration removed. Marketplace data now lives in data/db.json"
 }

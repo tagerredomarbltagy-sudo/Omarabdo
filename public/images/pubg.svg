@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2671"/>
+      <stop offset="100%" stop-color="#c33764"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#g1)"/>
+  <text x="50%" y="48%" text-anchor="middle" fill="#fff" font-size="52" font-family="Tahoma">PUBG Mobile</text>
+  <text x="50%" y="62%" text-anchor="middle" fill="#e9e9ff" font-size="24" font-family="Tahoma">Premium Account</text>
+</svg>

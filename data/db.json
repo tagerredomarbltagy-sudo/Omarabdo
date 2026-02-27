@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "b6307fe3-7aa6-4607-85d6-d709d1533a6a",
+      "game": "PUBG Mobile",
+      "title": "حساب ببجي أسطوري - RP 16 و 30 سكن نادر",
+      "price": 129,
+      "level": 67,
+      "rank": "Ace Dominator",
+      "platform": "Android / iOS",
+      "stock": 12,
+      "image": "/images/pubg.svg",
+      "features": [
+        "مربوط بطريقة آمنة",
+        "إمكانية تغيير البيانات",
+        "تسليم فوري"
+      ]
+    },
+    {
+      "id": "d35ed7db-f5d1-46be-b44f-756f88ecf23a",
+      "game": "FIFA",
+      "title": "Ultimate Team جاهز للمنافسات",
+      "price": 199,
+      "level": 52,
+      "rank": "Division 1",
+      "platform": "PC / PS",
+      "stock": 7,
+      "image": "/images/fifa.svg",
+      "features": [
+        "تشكيلة قوية",
+        "رصيد عملات مرتفع",
+        "ضمان استرجاع 48 ساعة"
+      ]
+    },
+    {
+      "id": "0ec7e480-8767-46ca-b6f0-73c84feb00c3",
+      "game": "eFootball PES",
+      "title": "حساب بيس بأفضل الأساطير",
+      "price": 149,
+      "level": 41,
+      "rank": "Top 500",
+      "platform": "Mobile",
+      "stock": 9,
+      "image": "/images/pes.svg",
+      "features": [
+        "تشكيلة أسطورية",
+        "تقدم كبير بالمواسم",
+        "دعم فني بعد الشراء"
+      ]
+    }
+  ],
+  "orders": []
+}

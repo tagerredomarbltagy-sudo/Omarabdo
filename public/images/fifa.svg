@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f9b0f"/>
+      <stop offset="100%" stop-color="#000428"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#g2)"/>
+  <text x="50%" y="48%" text-anchor="middle" fill="#fff" font-size="52" font-family="Tahoma">FIFA</text>
+  <text x="50%" y="62%" text-anchor="middle" fill="#d6ffe2" font-size="24" font-family="Tahoma">Ultimate Team Ready</text>
+</svg>
